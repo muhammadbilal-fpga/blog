@@ -1,4 +1,13 @@
 {{ define "content" }}
+{{ $rtlImage := resources.Get "images/services/rtl-development.png" }}
+{{ $rtlImageSmall := $rtlImage.Fill "360x203 webp q78 Center" }}
+{{ $rtlImageLarge := $rtlImage.Fill "720x405 webp q78 Center" }}
+{{ $verificationImage := resources.Get "images/services/fpga-verification.png" }}
+{{ $verificationImageSmall := $verificationImage.Fill "360x203 webp q78 Center" }}
+{{ $verificationImageLarge := $verificationImage.Fill "720x405 webp q78 Center" }}
+{{ $implementationImage := resources.Get "images/services/fpga-implementation.png" }}
+{{ $implementationImageSmall := $implementationImage.Fill "360x203 webp q78 Center" }}
+{{ $implementationImageLarge := $implementationImage.Fill "720x405 webp q78 Center" }}
 <main class="gtg-home">
   <section class="gtg-hero" aria-labelledby="gtg-hero-title">
     <div class="gtg-hero-copy">
@@ -6,7 +15,7 @@
       <h1 id="gtg-hero-title">FPGA design and verification for dependable digital systems.</h1>
       <p class="gtg-lead">
         I help teams implement and verify FPGA designs using Verilog/SystemVerilog,
-        AMD-Xilinx Vivado, and MATLAB, backed by 2.5 years of hands-on Zybo/Zynq experience.
+        AMD-Xilinx Vivado, and MATLAB.
       </p>
       <div class="gtg-actions">
         <a class="gtg-button gtg-button-primary" href="{{ "projects/" | relURL }}">View FPGA projects</a>
@@ -23,8 +32,7 @@
       </div>
       <p>Experience &amp; tools</p>
       <dl>
-        <div><dt>Experience</dt><dd>2.5 years</dd></div>
-        <div><dt>Platforms</dt><dd>Zybo / Zynq</dd></div>
+        <div><dt>Experience</dt><dd>3+</dd></div>
         <div><dt>HDL</dt><dd>Verilog / SystemVerilog</dd></div>
         <div><dt>Tools</dt><dd>Vivado / MATLAB</dd></div>
       </dl>
@@ -39,15 +47,36 @@
     </div>
     <div class="gtg-card-grid">
       <article class="gtg-card">
+        <img class="gtg-card-media"
+             src="{{ $rtlImageSmall.RelPermalink }}"
+             srcset="{{ $rtlImageSmall.RelPermalink }} 360w, {{ $rtlImageLarge.RelPermalink }} 720w"
+             sizes="(max-width: 768px) calc(100vw - 3.6rem), 33vw"
+             width="720" height="405"
+             alt="FPGA development board with digital circuit and waveform visualization"
+             loading="lazy" decoding="async">
         <div class="gtg-card-title"><span>01</span><h3>RTL development</h3></div>
         <p>Readable Verilog/SystemVerilog for datapaths, state machines, interfaces, and reusable modules.</p>
       </article>
       <article class="gtg-card">
+        <img class="gtg-card-media"
+             src="{{ $verificationImageSmall.RelPermalink }}"
+             srcset="{{ $verificationImageSmall.RelPermalink }} 360w, {{ $verificationImageLarge.RelPermalink }} 720w"
+             sizes="(max-width: 768px) calc(100vw - 3.6rem), 33vw"
+             width="720" height="405"
+             alt="Digital timing waveforms used for FPGA verification and ILA debugging"
+             loading="lazy" decoding="async">
         <div class="gtg-card-title"><span>02</span><h3>Verification</h3></div>
         <p>Testbenches, waveform analysis, and MATLAB reference-model comparison to check RTL behaviour.</p>
       </article>
       <article class="gtg-card">
-        <div class="gtg-card-title"><span>03</span><h3>Vivado &amp; Zynq support</h3></div>
+        <img class="gtg-card-media"
+             src="{{ $implementationImageSmall.RelPermalink }}"
+             srcset="{{ $implementationImageSmall.RelPermalink }} 360w, {{ $implementationImageLarge.RelPermalink }} 720w"
+             sizes="(max-width: 768px) calc(100vw - 3.6rem), 33vw"
+             width="720" height="405"
+             alt="FPGA development board connected to debugging probes for implementation testing"
+             loading="lazy" decoding="async">
+        <div class="gtg-card-title"><span>03</span><h3>FPGA implementation</h3></div>
         <p>IP integration, synthesis and implementation review, timing checks, and Zybo/Zynq debugging.</p>
       </article>
     </div>

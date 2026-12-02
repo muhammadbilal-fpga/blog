@@ -14,6 +14,7 @@ My work covers Verilog and SystemVerilog RTL, Vivado simulation and implementati
 |---|---|
 | FPGA platforms | Zybo and AMD-Xilinx Zynq |
 | RTL | Verilog and SystemVerilog |
+| Interfaces and protocols | SPI (Master/Slave), I2C, APB, AXI, FSI, and UDP |
 | FPGA workflow | Vivado simulation, synthesis, implementation, and timing review |
 | Verification | SystemVerilog testbenches, waveform analysis, and MATLAB comparison |
 | Engineering output | RTL source, test evidence, utilization/timing results, and documentation |

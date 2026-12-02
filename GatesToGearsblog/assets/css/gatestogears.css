@@ -38,7 +38,9 @@ body {
 
 .navigation .navigation-title {
   color: var(--gtg-ink);
+  font-size: 2rem;
   font-weight: 750;
+  line-height: 1;
   letter-spacing: 0.08em;
 }
 
@@ -276,6 +278,17 @@ body {
   border-radius: 0.8rem;
   background: var(--gtg-surface);
   box-shadow: 0 0.4rem 1.2rem rgba(29, 41, 57, 0.04);
+}
+
+.gtg-card-media {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 0 0 1.6rem;
+  border: 1px solid var(--gtg-border);
+  border-radius: 0.5rem;
+  object-fit: cover;
 }
 
 .gtg-card-title {
