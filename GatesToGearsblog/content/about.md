@@ -1,39 +1,40 @@
 +++
-title = "About GatesToGears"
-description = "GatesToGears is an FPGA engineering practice and technical publication focused on RTL and verification."
+title = "About Muhammad Bilal"
+description = "Muhammad Bilal is an FPGA engineer with 2.5 years of hands-on experience in Zybo/Zynq, Vivado, Verilog, SystemVerilog, and MATLAB verification."
 slug = "about"
 +++
 
-GatesToGears is an independent FPGA engineering practice and technical publication focused on the path from digital logic to dependable hardware.
+I am **Muhammad Bilal**, an FPGA engineer with 2.5 years of hands-on experience developing and verifying digital designs on Zybo/Zynq platforms.
 
-The goal is simple: make hardware work easier to understand, verify, reproduce, and maintain.
+My work covers Verilog and SystemVerilog RTL, Vivado simulation and implementation, and MATLAB-based reference-model comparison. I use GatesToGears to present practical engineering work with enough detail for another engineer to review and reproduce it.
 
-## Areas of focus
+## Experience and tools
 
-- FPGA and digital-system design
-- Verilog and SystemVerilog RTL
-- Testbenches, assertions, and functional verification
-- Interfaces, control logic, and reusable IP
-- Simulation, synthesis, implementation, and hardware debugging
-- Clear technical documentation
+| Area | Experience |
+|---|---|
+| FPGA platforms | Zybo and AMD-Xilinx Zynq |
+| RTL | Verilog and SystemVerilog |
+| FPGA workflow | Vivado simulation, synthesis, implementation, and timing review |
+| Verification | SystemVerilog testbenches, waveform analysis, and MATLAB comparison |
+| Engineering output | RTL source, test evidence, utilization/timing results, and documentation |
 
-## Engineering approach
+## How I work
 
 ### Start with the requirement
 
-Before writing RTL, define the interface, timing expectations, reset behavior, error cases, and evidence required for acceptance.
+I first define interfaces, clock and reset behaviour, numerical requirements, edge cases, and acceptance evidence.
 
 ### Design for verification
 
-Readable structure, explicit intent, assertions, and self-checking tests reduce ambiguity and make failures easier to diagnose.
+I keep RTL structured and readable, then check it with repeatable testbenches and, where appropriate, a MATLAB reference model.
 
-### Show the evidence
+### Report measurable results
 
-A design is more useful when its behavior can be reproduced. GatesToGears aims to publish the relevant code, tests, waveforms, trade-offs, and implementation results whenever confidentiality allows.
+The final handoff can include simulation results, MATLAB comparisons, resource utilization, timing reports, and implementation notes—not only source files.
 
-## Technical publishing
+## GatesToGears
 
-The GatesToGears blog and newsletter translate practical FPGA topics into detailed engineering guides. The same work also supports a growing set of public reference designs on GitHub.
+GatesToGears is my FPGA portfolio and technical publication. It documents projects, engineering decisions, verification methods, and lessons that are useful to FPGA teams and other developers.
 
 [Explore the blog →]({{< ref "posts" >}})  
 [View projects →]({{< ref "projects.md" >}})  

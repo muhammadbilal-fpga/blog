@@ -4,31 +4,32 @@ description = "FPGA reference designs, verification examples, and engineering ca
 slug = "projects"
 +++
 
-This portfolio is being built around reproducible FPGA and SystemVerilog work. Each published project will show the engineering process—not only the final source files.
+This portfolio presents FPGA work through architecture, verification evidence, and implementation results—not only source files.
 
-## What each case study will include
+## FFT implementation on Zybo/Zynq
 
-- The problem and design requirements
-- Architecture and key trade-offs
-- RTL structure and interface behavior
-- Verification strategy and simulation evidence
-- Synthesis, timing, or resource results when applicable
-- Instructions to reproduce the work
+**Status:** Case study in preparation
 
-## Current technical work
+This project implements and verifies an FFT design for the Zybo/Zynq platform. The completed case study will include:
 
-### SystemVerilog language guide
+- Design requirements and numerical format
+- Hardware architecture and data flow
+- Verilog/SystemVerilog module structure
+- RTL output compared with a MATLAB reference model
+- Vivado resource utilization
+- Timing results and achieved clock frequency
+- Problems encountered and design trade-offs
 
-An in-depth comparison of Verilog and SystemVerilog, including safer RTL constructs, finite-state machines, interfaces, assertions, constrained randomization, and functional coverage.
+The working case-study template is included in the repository and will be published after the measured results and diagrams are added.
 
-[Read SystemVerilog vs Verilog →]({{< ref "posts/svpost.md" >}})
+[View the project repository →](https://github.com/muhammadbilal-fpga/)
 
-### FPGA reference designs
+## Technical writing
 
-Public RTL and verification projects are in preparation. They will be added here as soon as their code, documentation, and results are ready for independent reproduction.
+### SystemVerilog vs Verilog
 
-[Follow the work on GitHub →](https://github.com/muhammadbilal-fpga/)
+An in-depth comparison of Verilog and SystemVerilog for RTL design and verification, with practical code examples.
 
-If your team has a related design or verification problem, you do not need to wait for the next public case study.
+[Read the article →]({{< ref "posts/svpost.md" >}})
 
 [Discuss a project →]({{< ref "contact.md" >}})

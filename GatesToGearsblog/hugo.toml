@@ -13,10 +13,10 @@ pagerSize = 10
 noClasses = false
 
 [params]
-author = "GatesToGears"
-description = "FPGA design, SystemVerilog verification, RTL engineering, and practical digital hardware resources."
-keywords = "FPGA,RTL,Verilog,SystemVerilog,digital design,verification,Vivado"
-info = ["FPGA Design & Verification", "RTL · SystemVerilog · Prototyping"]
+author = "Muhammad Bilal"
+description = "FPGA engineering portfolio of Muhammad Bilal: Zybo/Zynq development, Verilog and SystemVerilog RTL, Vivado implementation, and MATLAB-based verification."
+keywords = "Muhammad Bilal,FPGA,Zynq,Zybo,RTL,Verilog,SystemVerilog,Vivado,MATLAB,verification"
+info = ["FPGA Engineer", "Zynq · Vivado · SystemVerilog · MATLAB"]
 colorScheme = "auto"
 hideColorSchemeToggle = false
 since = 2026
