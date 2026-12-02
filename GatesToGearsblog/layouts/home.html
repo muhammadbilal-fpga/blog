@@ -1,0 +1,94 @@
+{{ define "content" }}
+<main class="gtg-home">
+  <section class="gtg-hero" aria-labelledby="gtg-hero-title">
+    <p class="gtg-eyebrow">FPGA DESIGN · VERIFICATION · TECHNICAL CONTENT</p>
+    <h1 id="gtg-hero-title">From logic gates to working hardware.</h1>
+    <p class="gtg-lead">
+      GatesToGears helps turn digital hardware ideas into clear, verifiable RTL—
+      with practical engineering around FPGA design, SystemVerilog, and prototyping.
+    </p>
+    <div class="gtg-actions">
+      <a class="gtg-button gtg-button-primary" href="{{ "contact/" | relURL }}">Discuss a project</a>
+      <a class="gtg-button gtg-button-secondary" href="{{ "services/" | relURL }}">Explore services</a>
+    </div>
+    <ul class="gtg-signal-list" aria-label="Core capabilities">
+      <li>RTL design</li>
+      <li>SystemVerilog verification</li>
+      <li>FPGA integration</li>
+      <li>Technical documentation</li>
+    </ul>
+  </section>
+
+  <section class="gtg-section" aria-labelledby="gtg-services-title">
+    <div class="gtg-section-heading">
+      <p class="gtg-eyebrow">HOW I CAN HELP</p>
+      <h2 id="gtg-services-title">Engineering support that stays testable.</h2>
+      <p>Focused help for teams that need readable RTL, stronger verification, or a clearer path to FPGA hardware.</p>
+    </div>
+    <div class="gtg-card-grid">
+      <article class="gtg-card">
+        <span class="gtg-card-number">01</span>
+        <h3>RTL design</h3>
+        <p>Structured Verilog and SystemVerilog for modules, control logic, interfaces, and reusable IP.</p>
+      </article>
+      <article class="gtg-card">
+        <span class="gtg-card-number">02</span>
+        <h3>Verification</h3>
+        <p>Self-checking testbenches, assertions, coverage planning, and debugging for more confident releases.</p>
+      </article>
+      <article class="gtg-card">
+        <span class="gtg-card-number">03</span>
+        <h3>FPGA support</h3>
+        <p>Design integration, implementation review, hardware bring-up support, and technical documentation.</p>
+      </article>
+    </div>
+    <p class="gtg-section-link"><a href="{{ "services/" | relURL }}">View all services <span aria-hidden="true">→</span></a></p>
+  </section>
+
+  <section class="gtg-section gtg-work" aria-labelledby="gtg-work-title">
+    <div class="gtg-section-heading">
+      <p class="gtg-eyebrow">WORK IN THE OPEN</p>
+      <h2 id="gtg-work-title">Code, decisions, and results—not just claims.</h2>
+    </div>
+    <div class="gtg-split">
+      <div>
+        <p>
+          Public reference designs and case studies will document the architecture,
+          verification approach, trade-offs, and implementation results behind each project.
+        </p>
+        <a class="gtg-text-link" href="{{ "projects/" | relURL }}">Visit the project portfolio <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="gtg-proof-list">
+        <div><strong>01</strong><span>Architecture and design intent</span></div>
+        <div><strong>02</strong><span>Simulation and verification evidence</span></div>
+        <div><strong>03</strong><span>Resource, timing, and hardware results</span></div>
+      </div>
+    </div>
+  </section>
+
+  {{ $posts := where .Site.RegularPages "Section" "posts" }}
+  {{ with index ($posts.ByDate.Reverse) 0 }}
+  <section class="gtg-section gtg-featured" aria-labelledby="gtg-featured-title">
+    <div class="gtg-section-heading">
+      <p class="gtg-eyebrow">LATEST FROM THE BLOG</p>
+      <h2 id="gtg-featured-title">Practical engineering notes.</h2>
+    </div>
+    <article class="gtg-featured-post">
+      <div>
+        <p class="gtg-post-meta">{{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} min read</p>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p>{{ .Description | default (.Summary | plainify | truncate 190) }}</p>
+      </div>
+      <a class="gtg-button gtg-button-secondary" href="{{ .RelPermalink }}">Read article</a>
+    </article>
+  </section>
+  {{ end }}
+
+  <section class="gtg-cta" aria-labelledby="gtg-cta-title">
+    <p class="gtg-eyebrow">HAVE AN FPGA PROBLEM?</p>
+    <h2 id="gtg-cta-title">Let’s turn it into a clear engineering plan.</h2>
+    <p>Share the device, interface, schedule, and current blocker. GatesToGears will help define the next practical step.</p>
+    <a class="gtg-button gtg-button-light" href="{{ "contact/" | relURL }}">Start a conversation</a>
+  </section>
+</main>
+{{ end }}

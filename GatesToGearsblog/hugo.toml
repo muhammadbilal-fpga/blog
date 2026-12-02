@@ -1,6 +1,7 @@
 baseURL = "https://3820bilal.github.io/blog/"
+languageCode = "en-us"
 locale = "en-us"
-title = "GatesToGears Blog"
+title = "GatesToGears"
 theme = "hugo-coder"
 enableRobotsTXT = true
 
@@ -13,11 +14,13 @@ noClasses = false
 
 [params]
 author = "GatesToGears"
-description = "Engineering, embedded systems, and technology articles."
-keywords = "engineering,embedded systems,technology,programming"
-info = ["From gates to gears"]
+description = "FPGA design, SystemVerilog verification, RTL engineering, and practical digital hardware resources."
+keywords = "FPGA,RTL,Verilog,SystemVerilog,digital design,verification,Vivado"
+info = ["FPGA Design & Verification", "RTL · SystemVerilog · Prototyping"]
 colorScheme = "auto"
 hideColorSchemeToggle = false
+since = 2026
+customCSS = ["css/gatestogears.css"]
 
 [[params.social]]
 name = "GitHub"
@@ -26,6 +29,31 @@ weight = 1
 url = "https://github.com/3820bilal/"
 
 [[menu.main]]
-name = "Blog"
+name = "Home"
 weight = 1
+url = ""
+
+[[menu.main]]
+name = "Services"
+weight = 2
+url = "services/"
+
+[[menu.main]]
+name = "Projects"
+weight = 3
+url = "projects/"
+
+[[menu.main]]
+name = "Blog"
+weight = 4
 url = "posts/"
+
+[[menu.main]]
+name = "About"
+weight = 5
+url = "about/"
+
+[[menu.main]]
+name = "Contact"
+weight = 6
+url = "contact/"
