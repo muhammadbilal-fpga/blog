@@ -1,0 +1,31 @@
+baseURL = "https://3820bilal.github.io/blog/"
+locale = "en-us"
+title = "GatesToGears Blog"
+theme = "hugo-coder"
+enableRobotsTXT = true
+
+[pagination]
+pagerSize = 10
+
+[markup]
+[markup.highlight]
+noClasses = false
+
+[params]
+author = "GatesToGears"
+description = "Engineering, embedded systems, and technology articles."
+keywords = "engineering,embedded systems,technology,programming"
+info = ["From gates to gears"]
+colorScheme = "auto"
+hideColorSchemeToggle = false
+
+[[params.social]]
+name = "GitHub"
+icon = "fa-brands fa-github fa-2x"
+weight = 1
+url = "https://github.com/3820bilal/"
+
+[[menu.main]]
+name = "Blog"
+weight = 1
+url = "posts/"
