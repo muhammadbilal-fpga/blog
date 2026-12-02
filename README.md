@@ -12,4 +12,4 @@ git submodule update --init --recursive
 hugo server --source GatesToGearsblog --buildDrafts
 ```
 
-The published site is available at <https://3820bilal.github.io/blog/>.
+The published site is available at <https://muhammadbilal-fpga.github.io/blog/>.

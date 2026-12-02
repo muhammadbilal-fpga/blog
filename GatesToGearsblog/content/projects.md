@@ -27,7 +27,7 @@ An in-depth comparison of Verilog and SystemVerilog, including safer RTL constru
 
 Public RTL and verification projects are in preparation. They will be added here as soon as their code, documentation, and results are ready for independent reproduction.
 
-[Follow the work on GitHub →](https://github.com/3820bilal/)
+[Follow the work on GitHub →](https://github.com/muhammadbilal-fpga/)
 
 If your team has a related design or verification problem, you do not need to wait for the next public case study.
 

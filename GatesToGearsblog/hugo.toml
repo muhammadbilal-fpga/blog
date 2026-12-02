@@ -1,4 +1,4 @@
-baseURL = "https://3820bilal.github.io/blog/"
+baseURL = "https://muhammadbilal-fpga.github.io/blog/"
 languageCode = "en-us"
 locale = "en-us"
 title = "GatesToGears"
@@ -26,7 +26,7 @@ customCSS = ["css/gatestogears.css"]
 name = "GitHub"
 icon = "fa-brands fa-github fa-2x"
 weight = 1
-url = "https://github.com/3820bilal/"
+url = "https://github.com/muhammadbilal-fpga/"
 
 [[menu.main]]
 name = "Home"
