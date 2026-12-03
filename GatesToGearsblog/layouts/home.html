@@ -17,6 +17,7 @@
         I help teams implement and verify FPGA designs using Verilog/SystemVerilog,
         AMD-Xilinx Vivado, and MATLAB.
       </p>
+      <p class="gtg-credibility">Muhammad Bilal, FPGA engineer, 3+ years in RTL design and verification</p>
       <div class="gtg-actions">
         <a class="gtg-button gtg-button-primary" href="{{ "projects/" | relURL }}">View FPGA projects</a>
         <a class="gtg-button gtg-button-secondary" href="{{ "contact/" | relURL }}">Discuss a project</a>
@@ -32,7 +33,7 @@
       </div>
       <p>Experience &amp; tools</p>
       <dl>
-        <div><dt>Experience</dt><dd>3+</dd></div>
+        <div><dt>Experience</dt><dd>3+ years</dd></div>
         <div><dt>HDL</dt><dd>Verilog / SystemVerilog</dd></div>
         <div><dt>Tools</dt><dd>Vivado / MATLAB</dd></div>
       </dl>
@@ -77,7 +78,7 @@
              alt="FPGA development board connected to debugging probes for implementation testing"
              loading="lazy" decoding="async">
         <div class="gtg-card-title"><span>03</span><h3>FPGA implementation</h3></div>
-        <p>IP integration, synthesis and implementation review, timing checks, and Zybo/Zynq debugging.</p>
+        <p>IP integration, synthesis and implementation review, timing checks, and FPGA debugging.</p>
       </article>
     </div>
     <p class="gtg-section-link"><a href="{{ "services/" | relURL }}">View all services <span aria-hidden="true">→</span></a></p>
@@ -88,20 +89,7 @@
       <p class="gtg-eyebrow">ENGINEERING EVIDENCE</p>
       <h2 id="gtg-work-title">Engineering work supported by measurable results.</h2>
     </div>
-    <div class="gtg-split">
-      <div>
-        <p>
-          The first case study documents an FFT implementation on Zybo, including
-          architecture, MATLAB comparison, resource utilization, and timing results.
-        </p>
-        <a class="gtg-text-link" href="{{ "projects/" | relURL }}">Visit the project portfolio <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="gtg-proof-list">
-        <div><strong>01</strong><span>Zybo/Zynq architecture</span></div>
-        <div><strong>02</strong><span>RTL versus MATLAB comparison</span></div>
-        <div><strong>03</strong><span>Utilization and timing results</span></div>
-      </div>
-    </div>
+    <a class="gtg-text-link" href="{{ "projects/" | relURL }}">Visit the project portfolio <span aria-hidden="true">→</span></a>
   </section>
 
   {{ $posts := where .Site.RegularPages "Section" "posts" }}
@@ -132,3 +120,5 @@
   </section>
 </main>
 {{ end }}
+
+{{ define "title" }}FPGA Design &amp; Verification Services | GatesToGears{{ end }}

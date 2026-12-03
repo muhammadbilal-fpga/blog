@@ -4,9 +4,13 @@ description = "Contact GatesToGears about FPGA design, SystemVerilog verificatio
 slug = "contact"
 +++
 
-Have an FPGA design, RTL verification, integration, or debugging problem? Share enough context to make the first conversation useful.
+Have an FPGA design, RTL verification, integration, debugging, writing, or collaboration inquiry? Share enough context to make the first conversation useful.
 
-## Project inquiries
+## Project and collaboration inquiries
+
+Email is the primary contact: [muhammadbilal3820@gmail.com](mailto:muhammadbilal3820@gmail.com)
+
+[Connect on LinkedIn →](https://www.linkedin.com/in/muhammad-bilal-63273b215/)
 
 Please include:
 
@@ -17,7 +21,9 @@ Please include:
 - Expected deliverables
 - Schedule or milestone date
 
-For now, you can start a public, non-confidential inquiry through the project repository:
+Technical-review requests, article suggestions, and open-source collaboration proposals are also welcome. Include the topic, intended audience, desired format, and deadline.
+
+As a secondary option, start a public, non-confidential inquiry through the project repository:
 
 [Start a GitHub project inquiry →](https://github.com/muhammadbilal-fpga/blog/issues/new?title=FPGA%20project%20inquiry)
 
@@ -25,8 +31,4 @@ You can also review the public work and profile here:
 
 [Visit the GatesToGears GitHub profile →](https://github.com/muhammadbilal-fpga/)
 
-> **Privacy note:** GitHub issues are public. Do not include proprietary source code, credentials, unreleased product details, or any information covered by an NDA. A private email and LinkedIn contact will be added here once the official GatesToGears channels are finalized.
-
-## Writing and collaboration
-
-Technical-review requests, article suggestions, and open-source collaboration proposals are welcome. Include the topic, intended audience, desired format, and deadline in your inquiry.
+> **Privacy note:** GitHub issues are public. Do not share confidential information or anything covered by an NDA.

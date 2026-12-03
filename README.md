@@ -1,6 +1,6 @@
 # GatesToGears
 
-FPGA engineering portfolio and technical blog by **Muhammad Bilal**, an FPGA engineer with 2.5 years of hands-on experience in Zybo/Zynq development, Verilog/SystemVerilog RTL, AMD-Xilinx Vivado, and MATLAB-based verification.
+FPGA engineering portfolio and technical blog by **Muhammad Bilal**, an FPGA engineer with 3+ years of hands-on experience in Zybo/Zynq development, Verilog/SystemVerilog RTL, AMD-Xilinx Vivado, and MATLAB-based verification.
 
 **Live site:** [muhammadbilal-fpga.github.io/blog](https://muhammadbilal-fpga.github.io/blog/)
 

@@ -1,10 +1,10 @@
 +++
 title = "About Muhammad Bilal"
-description = "Muhammad Bilal is an FPGA engineer with 2.5 years of hands-on experience in Zybo/Zynq, Vivado, Verilog, SystemVerilog, and MATLAB verification."
+description = "Muhammad Bilal is an FPGA engineer with 3+ years of hands-on experience in Vivado, Verilog, SystemVerilog, and MATLAB verification."
 slug = "about"
 +++
 
-I am **Muhammad Bilal**, an FPGA engineer with 2.5 years of hands-on experience developing and verifying digital designs on Zybo/Zynq platforms.
+I am **Muhammad Bilal**, an FPGA engineer with 3+ years of hands-on experience developing and verifying digital designs for FPGA platforms.
 
 My work covers Verilog and SystemVerilog RTL, Vivado simulation and implementation, and MATLAB-based reference-model comparison. I use GatesToGears to present practical engineering work with enough detail for another engineer to review and reproduce it.
 
@@ -12,7 +12,7 @@ My work covers Verilog and SystemVerilog RTL, Vivado simulation and implementati
 
 | Area | Experience |
 |---|---|
-| FPGA platforms | Zybo and AMD-Xilinx Zynq |
+| FPGA platforms | Xilinx/AMD FPGAs |
 | RTL | Verilog and SystemVerilog |
 | Interfaces and protocols | SPI (Master/Slave), I2C, APB, AXI, FSI, and UDP |
 | FPGA workflow | Vivado simulation, synthesis, implementation, and timing review |
@@ -36,6 +36,10 @@ The final handoff can include simulation results, MATLAB comparisons, resource u
 ## GatesToGears
 
 GatesToGears is my FPGA portfolio and technical publication. It documents projects, engineering decisions, verification methods, and lessons that are useful to FPGA teams and other developers.
+
+## Profiles
+
+[GitHub](https://github.com/muhammadbilal-fpga/) · [LinkedIn](https://www.linkedin.com/in/muhammad-bilal-63273b215/)
 
 [Explore the blog →]({{< ref "posts" >}})  
 [View projects →]({{< ref "projects.md" >}})  

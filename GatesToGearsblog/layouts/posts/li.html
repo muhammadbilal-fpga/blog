@@ -1,0 +1,12 @@
+<li class="gtg-post-list-item">
+  <span class="date">{{ .Date | time.Format (.Site.Params.dateFormat | default "January 2, 2006" ) }}</span>
+  <div class="gtg-post-list-copy">
+    <a class="title" href="{{ .Params.externalLink | default .RelPermalink }}">
+      {{ .Title -}}
+      {{- if .Draft -}}
+      <span class="draft">Draft</span>
+      {{- end -}}
+    </a>
+    {{ with .Description }}<p class="gtg-post-list-description">{{ . }}</p>{{ end }}
+  </div>
+</li>

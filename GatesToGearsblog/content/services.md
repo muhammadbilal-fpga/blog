@@ -4,7 +4,9 @@ description = "RTL design, SystemVerilog verification, FPGA integration, debuggi
 slug = "services"
 +++
 
-I provide focused FPGA engineering support based on 2.5 years of hands-on work with Zybo/Zynq, Vivado, Verilog/SystemVerilog, and MATLAB verification. A project can start with a design review or one clearly defined module before expanding.
+I provide focused FPGA engineering support based on 3+ years of hands-on work with Vivado, Verilog/SystemVerilog, and MATLAB verification.
+
+**Engagement:** Start with a design review or one defined module; scope, timeline, and price are agreed after the brief.
 
 ## RTL design and development
 
@@ -17,29 +19,27 @@ I provide focused FPGA engineering support based on 2.5 years of hands-on work w
 ## Verification and debugging
 
 - SystemVerilog testbenches and repeatable test cases
+- SVA assertions and coverage planning
 - Waveform-based debugging and root-cause analysis
 - Comparison of RTL output against MATLAB reference data
 - Fixed-point and numerical-result checks where applicable
-- Concise verification results and known-limitations summary
 
 ## FPGA integration and prototyping
 
-- Zybo/Zynq and Vivado project support
+- FPGA and Vivado project support
 - Module and IP integration
 - Clock, reset, and interface review
 - Synthesis and implementation issue investigation
 - Timing and resource-utilization review
 
-## Debugging and handoff
+## Deliverables
 
+- RTL source and testbench code
+- MATLAB vectors or scripts and simulation evidence
 - Architecture notes and block diagrams
-- Simulation evidence and MATLAB comparisons
 - Vivado utilization and timing reports
+- Verification results and known-limitations summary
 - Reproduction steps and implementation notes
-
-## What you receive
-
-Deliverables are agreed before work begins and may include RTL source, testbench code, MATLAB vectors or scripts, simulation evidence, Vivado reports, and a concise handoff document.
 
 ## A good project brief
 

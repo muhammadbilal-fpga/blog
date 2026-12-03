@@ -115,6 +115,14 @@ body {
   line-height: 1.58;
 }
 
+.gtg-credibility {
+  margin: 1rem 0 0;
+  color: var(--gtg-ink);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
 .gtg-actions {
   display: flex;
   flex-wrap: wrap;
@@ -488,6 +496,17 @@ body {
 
 .content article a {
   color: var(--gtg-accent);
+}
+
+.gtg-post-list-copy {
+  flex: 2;
+}
+
+.list .gtg-post-list-description {
+  margin: 0.5rem 0 1.6rem;
+  color: var(--gtg-muted);
+  font-size: 1.5rem;
+  line-height: 1.55;
 }
 
 .gtg-footer {

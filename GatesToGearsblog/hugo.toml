@@ -14,9 +14,8 @@ noClasses = false
 
 [params]
 author = "Muhammad Bilal"
-description = "FPGA engineering portfolio of Muhammad Bilal: Zybo/Zynq development, Verilog and SystemVerilog RTL, Vivado implementation, and MATLAB-based verification."
-keywords = "Muhammad Bilal,FPGA,Zynq,Zybo,RTL,Verilog,SystemVerilog,Vivado,MATLAB,verification"
-info = ["FPGA Engineer", "Zynq · Vivado · SystemVerilog · MATLAB"]
+description = "FPGA engineering portfolio of Muhammad Bilal: Verilog and SystemVerilog RTL, Vivado implementation, and MATLAB-based verification."
+info = ["FPGA Engineer", "Vivado · SystemVerilog · MATLAB"]
 colorScheme = "auto"
 hideColorSchemeToggle = false
 since = 2026
