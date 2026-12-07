@@ -6,7 +6,7 @@ slug = "services"
 
 I provide focused FPGA engineering support based on 3+ years of hands-on work with Vivado, Verilog/SystemVerilog, and MATLAB verification.
 
-**Engagement:** Start with a design review or one defined module; scope, timeline, and price are agreed after the brief.
+**Engagement:** Start with a design review or one defined module.
 
 ## RTL design and development
 

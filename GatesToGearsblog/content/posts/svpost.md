@@ -347,7 +347,7 @@ Use **SystemVerilog** when:
 - Writing maintainable, strongly typed RTL.
 - Building reusable bus interfaces and packages.
 - Writing assertions or coverage.
-- Developing a class-based or UVM verification environment.
+- Developing a class based or UVM verification environment.
 
 Use or maintain **Verilog** when:
 
@@ -355,7 +355,7 @@ Use or maintain **Verilog** when:
 - Delivering IP to a flow that accepts only Verilog.
 - Modifying a stable legacy module where a language migration would add unnecessary risk.
 
-Even in a Verilog-heavy project, new verification code can often be written in SystemVerilog while the existing RTL remains unchanged.
+Even in a Verilog heavy project, new verification code can often be written in SystemVerilog while the existing RTL remains unchanged.
 
 ## Practical migration strategy
 
