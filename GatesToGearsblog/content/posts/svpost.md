@@ -1,5 +1,5 @@
 +++
-title = "SystemVerilog vs Verilog: What Is the Difference?"
+title = "Verilog vs SystemVerilog for RTL Design: What’s the Difference?"
 date = 2026-12-01T18:00:22+05:00
 draft = false
 authors = ["Muhammad Bilal"]
